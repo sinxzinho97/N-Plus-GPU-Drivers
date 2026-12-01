@@ -1,0 +1,1 @@
+Upstream Mesa 26.3.1 license documentation and license texts, copied unmodified from the pinned Mesa archive. Consult per-file copyright and SPDX identifiers in upstream source. This folder is not a blanket relicensing of Mesa or third-party code. The maintainer should confirm the license for independently authored scripts before publishing.
