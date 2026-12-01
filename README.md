@@ -49,7 +49,7 @@ Samsung Xclipse| Separate experimental driver required
 Support for additional devices will be evaluated through community feedback.
 
 📊 Gaming Performance
-
+![N+ Turnip V10 Performance](benchmarks.png)
 Both V10 builds were developed with a focus on smooth gameplay, consistent frame delivery and efficient GPU processing.
 
 Real-device benchmarks are used to evaluate performance and guide future improvements.
